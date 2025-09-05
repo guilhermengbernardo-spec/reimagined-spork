@@ -1,0 +1,30 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# Build/dist
+build/
+dist/
+
+# Logs
+*.log
+
+# Test/typing
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Model/data caches
+.cache/
+.huggingface/
